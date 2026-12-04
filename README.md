@@ -1,4 +1,15 @@
-# PulseWatch
+<h1 align="center">PulseWatch</h1>
+<p align="center"><strong>Monitorización HTTP de webs y APIs</strong></p>
+
+[![CI frontend](https://github.com/Manuelklk03/PulseWatch/actions/workflows/frontend-ci.yml/badge.svg?branch=main)](https://github.com/Manuelklk03/PulseWatch/actions/workflows/frontend-ci.yml)
+[![CI backend](https://github.com/Manuelklk03/PulseWatch/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/Manuelklk03/PulseWatch/actions/workflows/backend-ci.yml)
+![Licencia Sin especificar](https://img.shields.io/badge/Licencia-Sin%20especificar-666666?style=flat-square)
+![React 19.3](https://img.shields.io/badge/React-19.3-149ECA?style=flat-square&logo=react)
+![TypeScript 6.0](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=flat-square&logo=typescript)
+![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-3776AB?style=flat-square&logo=python)
+![FastAPI 0.165+](https://img.shields.io/badge/FastAPI-0.165%2B-009688?style=flat-square&logo=fastapi)
+![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL-18-4169E1?style=flat-square&logo=postgresql)
+![Docker Base de datos](https://img.shields.io/badge/Docker-Base%20de%20datos-2496ED?style=flat-square&logo=docker)
 
 Monitorización de webs y APIs con gestión de incidencias.
 
