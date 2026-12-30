@@ -4,7 +4,7 @@ import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy.orm import Session
 
-from app.db.session import get_engine
+from app.db.session import get_engine, get_session
 from app.main import create_app
 
 
@@ -25,3 +25,13 @@ def session() -> Iterator[Session]:
         ) as session:
             yield session
         transaction.rollback()
+
+
+# Un cliente de la API cuyas rutas usan la sesión de pruebas (la que se deshace)
+# en vez de abrir una propia. dependency_overrides sustituye una dependencia de
+# FastAPI por otra solo en esta aplicación de prueba.
+@pytest.fixture
+def api_client(session: Session) -> TestClient:
+    app = create_app()
+    app.dependency_overrides[get_session] = lambda: session
+    return TestClient(app)
