@@ -2,7 +2,7 @@
 
 ## Actualización
 
-2026-11-27 — Área feature/database-base integrada en main (PR #19 a #22), la última con squash and merge. Normas de squash and merge y formato de PR actualizadas (rama docs/squash-and-pr-format, PR pendiente de integrar).
+2026-12-30 — API de monitores (GET y POST /monitors) hecha en la rama feature/monitors-api, con 36 pruebas. PR hacia main pendiente de integrar.
 
 ## Estado comprobado
 
@@ -39,7 +39,7 @@ React/TypeScript/Vite; Python/FastAPI; PostgreSQL 18 en Docker Compose con volum
 
 ## Siguiente paso
 
-Integrar docs/squash-and-pr-format. Después, el área feature/monitors-api: esquemas de Pydantic, rutas GET y POST /monitors con validación y pruebas contra PostgreSQL, escritas por Manuel con la explicación de Claude. Claude prepara aparte, con su propia tarea, el Dockerfile del backend y el servicio de la API en Compose, SonarQube con cobertura y la protección de main.
+Integrar feature/monitors-api. Después, conectar el frontend con la API (sustituir los datos de ejemplo de monitorsApi.ts y añadir el campo de timeout), escrito por Manuel con la explicación de Claude.
 
 ## Cómo actualizar
 

@@ -12,7 +12,7 @@ El trabajo se organiza por áreas, con dos niveles de rama:
 
 - **Rama de integración**: una por área de trabajo (por ejemplo feature/frontend-testing). Sale de main actualizada y agrupa varias tareas. Llega a main solo mediante una PR final, cuando el área está terminada y comprobada.
 - **Rama de tarea**: sale de la rama de integración y su PR va hacia esa rama, nunca hacia main.
-- **Cambio suelto** de documentación o configuración que no pertenece a ningún área: rama docs/ o chore/ desde main, con PR directa a main.
+- **Sin PR solo de documentación**: los cambios de documentación van como un commit más dentro de la PR de la tarea de código en curso. Un cambio de configuración que no pertenece a ningún área usa una rama chore/ o ci/ desde main, con PR directa a main.
 - **Una tarea por rama**: no mezclar tareas distintas en la misma rama ni cambiar de tarea con git stash sin avisar a Manuel.
 - **No traer main a una rama**: no hacer merge de main dentro de una rama de tarea o de integración. Si main avanza y la rama necesita esos cambios (por ejemplo, por conflictos), avisar a Manuel: se decide entre rebase con git push --force-with-lease, que él autoriza, o un merge puntual que se documenta en la PR.
 
