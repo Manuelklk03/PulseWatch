@@ -59,7 +59,7 @@ Estado actual: compose.yaml define un único servicio, `db`, con PostgreSQL. La 
 | Salud | Comprobación con pg_isready cada 5 segundos |
 | Variables | POSTGRES_USER, POSTGRES_PASSWORD, POSTGRES_DB y POSTGRES_PORT, en .env (copia de .env.example, que contiene valores ficticios) |
 
-El puerto 5433 evita chocar con otros PostgreSQL locales que usen el 5432. Si el 5433 también está ocupado, cambiar POSTGRES_PORT en .env.
+El puerto 5433 evita chocar con otros PostgreSQL locales que usen el 5432. Si el 5433 también está ocupado, cambiar en .env tanto POSTGRES_PORT como el puerto de DATABASE_URL. Si el puerto lo ocupa otra base de datos, el síntoma es un error de autenticación y no de conexión.
 
 Comandos, desde la raíz del repositorio (PowerShell):
 

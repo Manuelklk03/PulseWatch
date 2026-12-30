@@ -32,6 +32,8 @@ User, Monitor, CheckResult e Incident. Teams y Memberships llegan después.
 
 Monitor ya existe (tabla monitors, primera migración): identificador UUID, nombre, URL, intervalo de 30 a 3600 s, timeout de 1 a 30 s, estado (pending, up, down o paused) e instante de creación con zona horaria. Los límites los aplica la base de datos con restricciones CHECK (docs/decisions/0001-limites-de-comprobacion.md). Todavía no tiene dueño: la relación con User llega con la autenticación.
 
+La API expone GET /monitors (más recientes primero) y POST /monitors, con JSON en camelCase (docs/decisions/0002-contrato-api-monitores.md). Los esquemas de Pydantic (app/schemas/) están separados del modelo de base de datos. Sin autenticación ni paginación todavía.
+
 ## Reglas
 
 - Separar rutas HTTP, lógica de negocio y persistencia.

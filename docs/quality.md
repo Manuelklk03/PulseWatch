@@ -47,7 +47,7 @@ Desde backend/, comprobados el 2026-11-21 con Python 3.13.7:
 | uv run --env-file ../.env alembic check | Falla si los modelos tienen cambios sin migración |
 | uv run uvicorn app.main:app --reload | Arranca la API en local (http://127.0.0.1:8000, documentación en /docs) |
 
-Hay 8 pruebas: 2 del endpoint /health y 6 del modelo Monitor, estas contra PostgreSQL real dentro de una transacción que se deshace al terminar. La CI del backend (.github/workflows/backend-ci.yml) levanta un PostgreSQL de servicio, aplica las migraciones, comprueba que se pueden deshacer y volver a aplicar, y ejecuta ruff, mypy, alembic check y pytest. alembic check no compara las restricciones CHECK: de esas se encargan las pruebas. Sin cobertura medida todavía.
+Hay 36 pruebas: /health, el modelo Monitor, los esquemas y las rutas GET y POST /monitors. Las que usan la base de datos trabajan contra PostgreSQL real dentro de una transacción que se deshace al terminar. La CI del backend (.github/workflows/backend-ci.yml) levanta un PostgreSQL de servicio, aplica las migraciones, comprueba que se pueden deshacer y volver a aplicar, y ejecuta ruff, mypy, alembic check y pytest. alembic check no compara las restricciones CHECK: de esas se encargan las pruebas. Sin cobertura medida todavía.
 
 ## Pruebas significativas
 

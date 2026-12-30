@@ -48,6 +48,7 @@ Cambios completados, no planes futuros. Estos últimos pertenecen al roadmap.
 - Modelo Monitor y su primera migración: tabla monitors con identificador UUID, restricciones CHECK para el intervalo y el timeout, estado e instante de creación con zona horaria.
 - Pruebas del modelo contra PostgreSQL real, con una sesión que se deshace al terminar cada prueba.
 - La CI del backend levanta un PostgreSQL de servicio, aplica las migraciones, comprueba que se deshacen y vuelven a aplicarse, y ejecuta alembic check.
+- API de monitores: GET y POST /monitors con esquemas de Pydantic en camelCase, validación de la URL y los límites, y rechazo de campos que decide el sistema (decisión 0002).
 
 ### Decisiones
 
